@@ -1,0 +1,16 @@
+,missing_count,missing_ratio
+Cabin,687,0.7710437710437711
+Embarked,2,0.002244668911335578
+PassengerId,0,0.0
+Survived,0,0.0
+Pclass,0,0.0
+Name,0,0.0
+Sex,0,0.0
+Age,0,0.0
+SibSp,0,0.0
+Parch,0,0.0
+Ticket,0,0.0
+Fare,0,0.0
+FamilySize,0,0.0
+Deck,0,0.0
+Title,0,0.0
